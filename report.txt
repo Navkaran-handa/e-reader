@@ -1,0 +1,26 @@
+Warning: Width correction constrained.  The width correction value must be in the range of [0.000001 mm; -0.000002 mm] for the current design rules.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-F_Cu.gtl'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-GND.g1'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-PWR.g2'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-B_Cu.gbl'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-F_Silkscreen.gto'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-B_Silkscreen.gbo'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-F_Mask.gts'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-B_Mask.gbs'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-Edge_Cuts.gm1'.
+Created Gerber job file 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-job.gbrjob'.
+Info: Done.
+Warning: Width correction constrained.  The width correction value must be in the range of [0.000001 mm; -0.000002 mm] for the current design rules.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-F_Cu.gtl'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-GND.g1'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-PWR.g2'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-B_Cu.gbl'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-F_Silkscreen.gto'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-B_Silkscreen.gbo'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-F_Mask.gts'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-B_Mask.gbs'.
+Plotted to 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-Edge_Cuts.gm1'.
+Created Gerber job file 'C:\Users\navka\Documents\KiCad\E-Reader_name_undecided\ereader\ereader-job.gbrjob'.
+Info: Done.
+Info: Done.
+Info: Done.
